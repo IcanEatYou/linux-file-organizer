@@ -4,7 +4,7 @@ import shutil
 # Folder to organize
 SOURCE_FOLDER = Path.home() / "Downloads"
 
-# File type categories
+# File type
 FILE_TYPES = {
     "images": [".jpg", ".jpeg", ".png", ".gif", ".webp"],
     "videos": [".mp4", ".mkv", ".mov"],
